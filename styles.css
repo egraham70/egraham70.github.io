@@ -73,6 +73,14 @@ h2 { line-height: 1.04; }
 .facts dt { font-family: var(--font-display); font-size: var(--text-title); }
 .facts dd { margin: var(--space-xs) 0 0; color: var(--color-ink-2); }
 
+.ads { padding-top: 0; }
+.ad-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2xl); border-top: var(--rule-hair) solid var(--color-ink); padding-top: var(--space-xl); }
+.ad { margin: 0; display: grid; gap: var(--space-lg); align-content: start; }
+.ad img { width: 100%; height: auto; border: var(--rule-hair) solid var(--color-rule); box-shadow: var(--shadow-sheet); }
+.ad figcaption { display: grid; gap: var(--space-xs); }
+.ad h3 { font-size: var(--text-title); }
+.ad figcaption p { color: var(--color-ink-2); }
+.ad-note { margin-top: var(--space-xl); color: var(--color-muted); }
 .roles { padding-top: 0; }
 .roles details { scroll-margin-top: var(--space-xl); }
 .roles summary, .roles dl > div { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); align-items: baseline; }
@@ -123,6 +131,7 @@ footer { border-top: var(--rule-hair) solid var(--color-ink); }
   .nav nav a[href="#photos"] { display: none; }
   .head { gap: var(--space-md); margin-bottom: var(--space-xl); }
   .row { grid-template-columns: minmax(0, 1fr); gap: var(--space-md); }
+  .ad-grid { gap: var(--space-xl); }
   .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-xl); }
   .split { gap: var(--space-xl); }
   .coach { gap: var(--space-2xl); } .portrait { max-width: 420px; }
@@ -135,6 +144,7 @@ footer { border-top: var(--rule-hair) solid var(--color-ink); }
   .flow li { grid-template-columns: minmax(0, 1fr); gap: 0; padding-block: var(--space-sm); }
   #results-cards { min-height: 364px; } .ring { height: 300px; }
   .facts { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-lg); }
+  .ad-grid { grid-template-columns: minmax(0, 1fr); }
   .photos { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none; gap: var(--space-xs); }
   .photos img { aspect-ratio: 1; height: auto; }
   .photos .wide, .photos .wide.right { grid-column: 1 / -1; grid-row: auto; aspect-ratio: 4 / 3; }
